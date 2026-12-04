@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RoadCare - Road Damage Reporting</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-public-stats="true">
+  <header class="navbar"><div class="container nav-inner">
+    <a class="brand" href="index.html"><span class="brand-mark"><i class="fa-solid fa-road"></i></span>RoadCare</a>
+    <button class="mobile-menu" data-menu-button aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+    <nav class="nav-links" data-nav-menu>
+      <a href="#home">Home</a><a href="#about">About</a><a href="#how">How It Works</a>
+      <a href="report.html">Report Issue</a><a href="track.html">Track</a>
+      <a data-auth="guest" href="login.html">Login</a><a data-auth="guest" class="btn btn-primary" href="register.html">Register</a>
+      <a data-auth="member" href="user-dashboard.html">Dashboard</a><a data-auth="member" data-logout href="#">Logout</a>
+    </nav>
+  </div></header>
+  <main id="home">
+    <section class="hero"><div class="container hero-inner">
+      <div><div class="eyebrow">Civic reporting platform</div><h1>Together for <span>Safer Roads</span></h1>
+        <p>Report potholes, cracks and damaged streets in seconds. Help local authorities identify, prioritize and repair unsafe road conditions.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="report.html"><i class="fa-solid fa-plus"></i> Report a Road Issue</a><a class="btn btn-outline" href="track.html"><i class="fa-solid fa-magnifying-glass"></i> Track Complaint</a></div>
+      </div>
+      <div class="road-visual"><i class="fa-solid fa-road-circle-check"></i><div class="road-card one"><i class="fa-solid fa-circle-check" style="color:#198754"></i> Issue Resolved</div><div class="road-card two"><i class="fa-solid fa-triangle-exclamation" style="color:#d97706"></i> Repair in Progress</div></div>
+    </div></section>
+    <section class="section"><div class="container"><div class="stats">
+      <div class="stat-card"><i class="fa-solid fa-file-circle-plus"></i><strong data-stat-total>0</strong><span>Total Reports</span></div>
+      <div class="stat-card"><i class="fa-solid fa-circle-check"></i><strong data-stat-resolved>0</strong><span>Resolved Complaints</span></div>
+      <div class="stat-card"><i class="fa-solid fa-hourglass-half"></i><strong data-stat-pending>0</strong><span>Pending Complaints</span></div>
+      <div class="stat-card"><i class="fa-solid fa-users-gear"></i><strong data-stat-teams>0</strong><span>Active Maintenance Teams</span></div>
+    </div></div></section>
+    <section class="section" id="how" style="background:white"><div class="container"><div class="section-heading"><div class="eyebrow">Simple process</div><h2>How It Works</h2><p>From reporting a damaged road to final resolution, every step is transparent and easy to follow.</p></div>
+      <div class="steps">
+        <div class="feature-card"><div class="step-number">1</div><h3>Report an Issue</h3><p>Submit location, details and a photograph of the damaged road.</p></div>
+        <div class="feature-card"><div class="step-number">2</div><h3>Verification</h3><p>The complaint is reviewed and assigned a priority level.</p></div>
+        <div class="feature-card"><div class="step-number">3</div><h3>Team Assignment</h3><p>An available maintenance team is assigned to the case.</p></div>
+        <div class="feature-card"><div class="step-number">4</div><h3>Issue Resolved</h3><p>After repair, the complaint status is updated to resolved.</p></div>
+      </div>
+    </div></section>
+    <section class="section" id="about"><div class="container about-grid">
+      <div class="road-visual" style="height:380px"><i class="fa-solid fa-city" style="font-size:130px"></i></div>
+      <div><div class="eyebrow">About RoadCare</div><h2>Connecting citizens and civic teams</h2><p>RoadCare makes it easier for residents to report damaged roads and helps administrators coordinate timely maintenance through one transparent platform.</p><p>All records in this academic demonstration are stored securely in your browser using LocalStorage.</p></div>
+    </div></section>
+  </main>
+  <footer class="footer"><div class="container"><div class="footer-grid"><div><a class="brand" href="index.html" style="color:white"><span class="brand-mark">RC</span>RoadCare</a><p>A frontend-only civic road damage reporting system.</p></div><div><h4>Navigate</h4><div class="footer-links"><a href="index.html">Home</a><a href="#about">About</a><a href="report.html">Report Issue</a></div></div><div><h4>Support</h4><div class="footer-links"><a href="track.html">Track Complaint</a><a href="login.html">Login</a><a href="register.html">Register</a></div></div></div><div class="footer-bottom">© 2026 RoadCare | LPU B.Tech CSE CA1 Project</div></div></footer>
+  <div class="toast" data-toast></div>
+  <script src="js/storage.js"></script><script src="js/app.js"></script>
+</body>
+</html>

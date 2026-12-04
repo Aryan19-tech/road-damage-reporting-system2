@@ -1,0 +1,7 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Track Complaint | RoadCare</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/auth.css"><link rel="stylesheet" href="css/responsive.css"></head>
+<body><header class="navbar"><div class="container nav-inner"><a class="brand" href="index.html"><span class="brand-mark"><i class="fa-solid fa-road"></i></span>RoadCare</a><nav class="nav-links"><a href="index.html">Home</a><a href="report.html">Report Issue</a><a href="login.html">Login</a></nav></div></header>
+<main class="section"><div class="container tracking-box"><div class="section-heading"><div class="eyebrow">Complaint status</div><h2>Track Your Complaint</h2><p>Enter your generated Complaint ID to view the latest repair status.</p></div>
+<div class="card" style="padding:24px"><form id="trackingForm" class="location-row"><input id="complaintId" placeholder="Example: RC-2026-1001" required style="flex:1;border:1px solid #dde5ef;border-radius:10px;padding:12px;font:inherit"><button class="btn btn-primary" type="submit">Track</button></form></div>
+<div id="trackingResult" style="display:none;margin-top:18px"></div></div></main><div class="toast" data-toast></div>
+<script src="js/storage.js"></script><script src="js/app.js"></script><script src="js/tracking.js"></script></body></html>
